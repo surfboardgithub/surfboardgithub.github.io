@@ -364,9 +364,9 @@ A：在部分网络环境下确实会减少握手时间、提升速度，但这�
         全局代理适合游戏或全局科学上网，将所有流量通过节点；规则代理仅对指定应用或 IP 走代理，可提高带宽利用率和访问效率，根据使用场景灵活选择模式。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>VMess 配置 TLS+WebSocket 有哪些性能优势？</h5></div>
+    <div class="panel-heading"><h5>Hiddify Next 如何设置不同用户的带宽限制？</h5></div>
     <div class="panel-body">
-        TLS+WebSocket 可伪装 HTTPS 流量，增强抗封锁能力，同时降低被封检测风险。结合策略组和节点延迟检测，可保证访问速度和连接稳定性，适合视频和游戏场景。<hr />    </div>
+        管理员可为每个用户设置独立的带宽上限和流量配额。超过配额后可自动阻断或降速，确保服务器资源合理分配，避免单个用户占用过多带宽而影响其他用户体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Potatso Lite 为什么在 iOS 上广受欢迎？</h5></div>
@@ -374,29 +374,9 @@ A：在部分网络环境下确实会减少握手时间、提升速度，但这�
         Potatso Lite 是一款操作简洁的代理工具，支持多种代理协议和自定义规则。它适合不需要复杂配置的用户，界面友好、性能稳定，非常适合日常轻量使用和应用代理。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Trojan 服务器如何防止被扫描到真实 IP？</h5></div>
-    <div class="panel-body">
-        可以把 Trojan 部署在反向代理或 CDN 后端，使用 CDN 的中转与域名伪装；同时避免在服务器上暴露其他与域名不匹配的服务，关闭 FTP/SSH 直连并设置防火墙白名单。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>QuantumultX 的重写脚本可以实现哪些功能？</h5></div>
-    <div class="panel-body">
-        QuantumultX 支持 JavaScript 重写脚本，可修改请求头、响应内容、跳转 URL、广告屏蔽和定制化流量处理。结合策略组可实现个性化网络访问和优化，提高用户体验。<hr />    </div>
-</div>
-<div class="panel panel-default">
     <div class="panel-heading"><h5>Nekoray 支持 Trojan 吗？</h5></div>
     <div class="panel-body">
         支持。Nekoray 基于 sing-box 核心，能兼容 Trojan、Vmess、Vless、Hysteria2 等多种协议。用户可在同一界面中管理和切换不同类型节点，非常方便。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Hiddify Next 如何设置不同用户的带宽限制？</h5></div>
-    <div class="panel-body">
-        管理员可为每个用户设置独立的带宽上限和流量配额。超过配额后可自动阻断或降速，确保服务器资源合理分配，避免单个用户占用过多带宽而影响其他用户体验。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Clash 的策略组可设置延迟阈值吗？</h5></div>
-    <div class="panel-body">
-        可以。用户可定义延迟阈值，当节点延迟超过设定值时，策略组会自动切换至其他低延迟节点，提高网络速度和稳定性，优化访问体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Mellow TUN 模式适合哪些应用？</h5></div>
@@ -406,7 +386,27 @@ A：在部分网络环境下确实会减少握手时间、提升速度，但这�
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Clash 如何手动设置某应用直连？</h5></div>
     <div class="panel-body">
-        在 Clash 的规则文件中添加 PROCESS-NAME 规则，如 `PROCESS-NAME,chrome.exe,DIRECT`。保存并重启后，该应用的流量将绕过代理直连。适用于游戏或内网程序等特殊场景。    </div>
+        在 Clash 的规则文件中添加 PROCESS-NAME 规则，如 `PROCESS-NAME,chrome.exe,DIRECT`。保存并重启后，该应用的流量将绕过代理直连。适用于游戏或内网程序等特殊场景。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>QuantumultX 的重写脚本可以实现哪些功能？</h5></div>
+    <div class="panel-body">
+        QuantumultX 支持 JavaScript 重写脚本，可修改请求头、响应内容、跳转 URL、广告屏蔽和定制化流量处理。结合策略组可实现个性化网络访问和优化，提高用户体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Trojan 服务器如何防止被扫描到真实 IP？</h5></div>
+    <div class="panel-body">
+        可以把 Trojan 部署在反向代理或 CDN 后端，使用 CDN 的中转与域名伪装；同时避免在服务器上暴露其他与域名不匹配的服务，关闭 FTP/SSH 直连并设置防火墙白名单。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Clash 的策略组可设置延迟阈值吗？</h5></div>
+    <div class="panel-body">
+        可以。用户可定义延迟阈值，当节点延迟超过设定值时，策略组会自动切换至其他低延迟节点，提高网络速度和稳定性，优化访问体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>VMess 配置 TLS+WebSocket 有哪些性能优势？</h5></div>
+    <div class="panel-body">
+        TLS+WebSocket 可伪装 HTTPS 流量，增强抗封锁能力，同时降低被封检测风险。结合策略组和节点延迟检测，可保证访问速度和连接稳定性，适合视频和游戏场景。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -454,16 +454,16 @@ A：在部分网络环境下确实会减少握手时间、提升速度，但这�
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/2026-11-28-free-subscribe-node.htm" title="11月28日 | Surfboard节点订阅每天更新18.1M/S免费节点订阅链接，Surfboard免费机场">11月28日 | Surfboard节点订阅每天更新18.1M/S免费节点订阅链接，Surfboard免费机场</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-surfboard-2026-11-25.htm" title="11月25日 | Surfboard节点订阅每天更新21.7M/S免费节点订阅链接，Surfboard免费机场">11月25日 | Surfboard节点订阅每天更新21.7M/S免费节点订阅链接，Surfboard免费机场</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/linux-surfboard-node-2026-11-27.htm" title="11月27日 | Surfboard节点订阅每天更新21.2M/S免费节点订阅链接，Surfboard免费机场">11月27日 | Surfboard节点订阅每天更新21.2M/S免费节点订阅链接，Surfboard免费机场</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-surfboard-2026-11-17.htm" title="11月17日 | Surfboard节点订阅每天更新22.9M/S免费节点订阅链接，Surfboard免费机场">11月17日 | Surfboard节点订阅每天更新22.9M/S免费节点订阅链接，Surfboard免费机场</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-surfboard-2026-11-7.htm" title="11月7日 | Surfboard节点订阅每天更新20.1M/S免费节点订阅链接，Surfboard免费机场">11月7日 | Surfboard节点订阅每天更新20.1M/S免费节点订阅链接，Surfboard免费机场</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/linux-surfboard-node-2026-12-5.htm" title="12月5日 | Surfboard节点订阅每天更新22.4M/S免费节点订阅链接，Surfboard免费机场">12月5日 | Surfboard节点订阅每天更新22.4M/S免费节点订阅链接，Surfboard免费机场</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-11-21.htm" title="11月21日 | Surfboard节点订阅每天更新18.4M/S免费节点订阅链接，Surfboard免费机场">11月21日 | Surfboard节点订阅每天更新18.4M/S免费节点订阅链接，Surfboard免费机场</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-surfboard-2026-11-5.htm" title="11月5日 | Surfboard节点订阅每天更新19.2M/S免费节点订阅链接，Surfboard免费机场">11月5日 | Surfboard节点订阅每天更新19.2M/S免费节点订阅链接，Surfboard免费机场</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-11-14-surfboard-node.htm" title="11月14日 | Surfboard节点订阅每天更新22.6M/S免费节点订阅链接，Surfboard免费机场">11月14日 | Surfboard节点订阅每天更新22.6M/S免费节点订阅链接，Surfboard免费机场</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-12-1.htm" title="12月1日 | Surfboard节点订阅每天更新21.4M/S免费节点订阅链接，Surfboard免费机场">12月1日 | Surfboard节点订阅每天更新21.4M/S免费节点订阅链接，Surfboard免费机场</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-12-2-share-surfboard-node.htm" title="12月2日 | Surfboard节点订阅每天更新19.1M/S免费节点订阅链接，Surfboard免费机场">12月2日 | Surfboard节点订阅每天更新19.1M/S免费节点订阅链接，Surfboard免费机场</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-11-19.htm" title="11月19日 | Surfboard节点订阅每天更新19.9M/S免费节点订阅链接，Surfboard免费机场">11月19日 | Surfboard节点订阅每天更新19.9M/S免费节点订阅链接，Surfboard免费机场</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-30-free-surfboard-node.htm" title="11月30日 | Surfboard节点订阅每天更新19.7M/S免费节点订阅链接，Surfboard免费机场">11月30日 | Surfboard节点订阅每天更新19.7M/S免费节点订阅链接，Surfboard免费机场</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-10-node-share.htm" title="11月10日 | Surfboard节点订阅每天更新20.9M/S免费节点订阅链接，Surfboard免费机场">11月10日 | Surfboard节点订阅每天更新20.9M/S免费节点订阅链接，Surfboard免费机场</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-12-3.htm" title="12月3日 | Surfboard节点订阅每天更新19M/S免费节点订阅链接，Surfboard免费机场">12月3日 | Surfboard节点订阅每天更新19M/S免费节点订阅链接，Surfboard免费机场</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-6-share-surfboard-node.htm" title="11月6日 | Surfboard节点订阅每天更新21.1M/S免费节点订阅链接，Surfboard免费机场">11月6日 | Surfboard节点订阅每天更新21.1M/S免费节点订阅链接，Surfboard免费机场</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/free-surfboard-2026-11-9.htm" title="11月9日 | Surfboard节点订阅每天更新23M/S免费节点订阅链接，Surfboard免费机场">11月9日 | Surfboard节点订阅每天更新23M/S免费节点订阅链接，Surfboard免费机场</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-12-6-free-surfboard-node.htm" title="12月6日 | Surfboard节点订阅每天更新19.3M/S免费节点订阅链接，Surfboard免费机场">12月6日 | Surfboard节点订阅每天更新19.3M/S免费节点订阅链接，Surfboard免费机场</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -475,7 +475,7 @@ A：在部分网络环境下确实会减少握手时间、提升速度，但这�
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">6</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
+                <h4><span class="badge" style="float: right;">13</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">25</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
